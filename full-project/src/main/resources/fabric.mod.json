@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1, "id": "zealot-tracker", "version": "${version}",
+  "name": "Zealot Tracker", "environment": "client",
+  "entrypoints": { "client": ["dev.zealot.ZealotTracker", "dev.zealot.CollectionTracker"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "~26.2", "java": ">=25", "fabric-api": "*" }
+}
